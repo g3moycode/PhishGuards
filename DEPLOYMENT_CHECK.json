@@ -1,0 +1,37 @@
+{
+  "checked_on": "2026-12-15",
+  "platform": "Linux / Python 3.12; local Streamlit AppTest",
+  "xgboost_variant": "xgboost-cpu",
+  "xgboost_version": "3.4.1",
+  "cuda_enabled": false,
+  "prediction_checks": [
+    {
+      "case": "youtube_home",
+      "score": 0.21878588199615479,
+      "expected_prior_score": 0.21878588199615479,
+      "matches_original": true,
+      "contributions": 54
+    },
+    {
+      "case": "youtube_video",
+      "score": 0.036776136606931686,
+      "expected_prior_score": 0.036776136606931686,
+      "matches_original": true,
+      "contributions": 54
+    },
+    {
+      "case": "binusmaya",
+      "score": 0.2400217354297638,
+      "expected_prior_score": 0.2400217354297638,
+      "matches_original": true,
+      "contributions": 54
+    }
+  ],
+  "four_tabs_rendered": true,
+  "report_dataframes_rendered": 9,
+  "successful_url_submission": true,
+  "invalid_url_clears_previous_score": true,
+  "cloud_server_config_checked": true,
+  "cloud_deployment_performed": false,
+  "live_cloud_resource_test_performed": false
+}

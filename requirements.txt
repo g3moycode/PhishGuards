@@ -1,0 +1,8 @@
+# Runtime demo Streamlit Community Cloud; gunakan Python 3.12.
+# Varian CPU resmi XGBoost memakai API yang sama dan tidak mengunduh CUDA/NCCL.
+numpy==2.3.5
+pandas==2.2.3
+xgboost-cpu==3.4.1
+tldextract==5.4.0
+streamlit==1.68.0
+altair==6.4.0

@@ -1,0 +1,33 @@
+{
+  "project": "PhishGuard Streamlit demo",
+  "date_jakarta": "2026-12-15",
+  "python": "3.12",
+  "entrypoint": "app.py",
+  "public_deployment_created": false,
+  "training_required": false,
+  "model_threshold": 0.3,
+  "unchanged_from_aol_package": {
+    "engine.py": "75447b6b234a3d38ec98f11d034707d1973348382488ac0fa2fe783ad04d5d1c",
+    "ui_helpers.py": "770657c1969f3d8a55c273c146e5b7bb7305858a4d567a3820d4ee3072c3a58e",
+    "encoding.py": "f67b87ef3adc72bfb7a1fab4532dfe986007e6ac5c69eec8c14c5f23ef7e30a6",
+    "url_features.py": "2067439e0b3af9770506130029b5099bfeea67673a17ebf0dc848be1a96411ae",
+    "styles.css": "bdd6e50a570f85cef7a5b7bede8c1b259bce940baf178c1bcbb2d8f3635d5ba8",
+    "models/selection.json": "2c1cefa15cc73f6d061ff288746e6870ee31a7bca5598e04849ace9df8921ea9",
+    "models/encoding.json": "a60ce8c29bc016ca58a3452358b8d212f8a9e9d6d03a73724175932d6f71fcbf",
+    "models/xgboost_support3.ubj": "ad796c11ac0e75020a20549766f12af3d28c7181e8175c67038cd51e008e9071",
+    "reports/evaluation.json": "f48f0881fddc0e2fe212ff69eae99e0641c8641690b5e3082ff48009f72e43ce",
+    "reports/model_comparison.csv": "3106d67ec38cc99fd352e3475829e418be6fb1072ed98bdcdb181d5440bea6b7",
+    "reports/external_probe.json": "81943589ef1a99a408110d4b91874ed87edd4150a7a45e5198e3f65214e19b74",
+    "reports/subgroup_metrics.csv": "8fdba4ae46724b5f6e64e83184a973d4f91fc9e7df5cf2009411c65bf8551649",
+    "reports/tld_errors.csv": "814b6032a20da5796dadae1986869166dfb644534c77cfbd287549ac4e4974e0",
+    "reports/cross_validation.csv": "c27b2ce60e63c8f3be7ddcf96158daa1b6448a8fc7cabd70f7ac47c518a9c04b",
+    "reports/diagnostic_urls.csv": "21093987c287df2f5249a496b261107c862a9745818f2eec843cb7392aa10e93",
+    "DATA_SOURCES.md": "b2b7e09c08f62c143e4b9a837fcf90257453c716f52272f2a900747182c5fdd0"
+  },
+  "hosting_changes": [
+    "Streamlit server binding/headless config",
+    "CPU-only XGBoost package 3.4.1",
+    "server processing disclosure",
+    "cloud-appropriate error and documentation copy"
+  ]
+}

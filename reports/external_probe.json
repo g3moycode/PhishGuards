@@ -1,0 +1,33 @@
+{
+  "model": "XGBoost_support3",
+  "threshold": 0.3,
+  "metrics": {
+    "n": 3131,
+    "accuracy": 0.8677738741616097,
+    "precision_phishing": 0.8499308437067773,
+    "recall_phishing": 0.861851332398317,
+    "f1_phishing": 0.8558495821727019,
+    "roc_auc": 0.9393064701212918,
+    "pr_auc": 0.9361931594639344,
+    "balanced_accuracy": 0.8672893025627948,
+    "brier": 0.09877977520227432,
+    "fpr": 0.12727272727272726,
+    "fnr": 0.13814866760168304,
+    "tn": 1488,
+    "fp": 217,
+    "fn": 197,
+    "tp": 1229
+  },
+  "input_rows": 3131,
+  "included_rows": 3131,
+  "excluded_rows": 0,
+  "domain_overlap_with_train_validation": 0,
+  "elapsed_seconds": 0.04591797900002348,
+  "sample_strategy": "Fixed first 5000 official PhreshPhish test records by shard order; deduplicated and filtered before scoring for validity and unseen development domains. This is a convenience transfer probe, not the full official benchmark.",
+  "source_url": "https://huggingface.co/datasets/phreshphish/phreshphish",
+  "source_revision": "eca603e0ecd4f698f8d4d226c088659e72681239",
+  "license": "CC BY 4.0; anti-phishing research",
+  "model_selection_sha256": "2c1cefa15cc73f6d061ff288746e6870ee31a7bca5598e04849ace9df8921ea9",
+  "probe_sha256": "0654b566cc1eb343974cf92be57d13e33443dd9b46eeb6e1c246b3630e979be0",
+  "used_for_training_or_threshold_selection": false
+}

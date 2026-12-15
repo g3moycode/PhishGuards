@@ -1,0 +1,56 @@
+{
+  "active_model": "XGBoost_support3",
+  "threshold": 0.3,
+  "score_calibrated": false,
+  "feature_count": 54,
+  "encoded_feature_count": 134,
+  "train_rows": 587469,
+  "validation_rows": 123762,
+  "test_rows": 120263,
+  "domain_overlap_count": 0,
+  "test_status": "Uji internal gabungan: pembagian domain V3 dipertahankan setelah koreksi label berbasis sumber, ditambah data PhreshPhish yang dikelompokkan menurut domain. Bagian V3 pernah diperiksa pada eksperimen sebelumnya; hasil ini bukan tolok ukur eksternal baru.",
+  "model_version": "3.1.0-source-repair-modern-support",
+  "dataset_sources": [
+    "Kaggle",
+    "LegitPhish",
+    "PhiUSIIL",
+    "PhishStorm_corrected",
+    "PhreshPhish_support"
+  ],
+  "active_test_metrics": {
+    "n": 120263,
+    "accuracy": 0.8937744776032529,
+    "precision_phishing": 0.8029671259366691,
+    "recall_phishing": 0.8094977002040878,
+    "f1_phishing": 0.8062191884717482,
+    "roc_auc": 0.9496832802213448,
+    "pr_auc": 0.9093636440612163,
+    "balanced_accuracy": 0.8674578649017786,
+    "brier": 0.07027574628591537,
+    "fpr": 0.07458197040053069,
+    "fnr": 0.19050229979591216,
+    "tn": 80913,
+    "fp": 6521,
+    "fn": 6254,
+    "tp": 26575
+  },
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit_learn": "1.8.0",
+    "xgboost": "3.4.1"
+  },
+  "methodology": "Ekstraksi fitur teks dengan parser yang sama dan tanpa jaringan; encoder TLD serta scaler hanya dipelajari dari data latihan; model, bobot sumber tambahan, dan ambang dipilih memakai validasi; domain dipisahkan antarsplit; validasi silang lima fold berdasarkan domain pada data latihan; uji internal dan probe eksternal dilakukan setelah pilihan dibekukan.",
+  "limitations": [
+    "Analisis URL saja tidak memverifikasi isi halaman, reputasi, atau apakah situs asli sedang disusupi.",
+    "Label sumber bersifat historis. Referensi PhishStorm diambil dari mirror publik yang dicatat setelah unduhan sumber utama mengembalikan 403.",
+    "Bagian V3 pada data uji pernah diperiksa dalam eksperimen sebelumnya; hasil gabungan dilaporkan sebagai evaluasi internal.",
+    "Skor mentah model belum dikalibrasi secara independen terhadap frekuensi phishing di penggunaan nyata.",
+    "Sampel tambahan dan probe PhreshPhish memakai urutan shard yang ditetapkan, bukan sampel acak yang mewakili seluruh benchmark.",
+    "Studi kegunaan dengan 15–20 peserta nyata masih harus dilakukan oleh tim mahasiswa."
+  ],
+  "label_corrections": 91787,
+  "quarantined_reference_rows": 19,
+  "ai_disclosure": "AI membantu audit sumber, pemrograman, eksperimen, dan dokumentasi. Pemeriksaan mahasiswa, kontribusi nyata, perhitungan persentase bantuan AI, tanda tangan, dan studi pengguna nyata masih diperlukan."
+}
